@@ -1,0 +1,95 @@
+<html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>CROWN ULZIIGIN BEST CARS COMPANY - Машины жагсаалт</title>
+    <style>
+        body { background-color: #000; color: #fff; font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; }
+        header { padding: 40px; text-align: center; border-bottom: 1px solid #1a1a1a; }
+        .logo { color: #ffd700; font-size: 35px; font-weight: bold; letter-spacing: 3px; }
+        
+        .car-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+            gap: 30px; max-width: 1200px; margin: 50px auto; padding: 20px;
+        }
+
+        .car-card { 
+            background: #0a0a0a; border: 1px solid #222; border-radius: 12px; 
+            overflow: hidden; text-decoration: none; color: #fff; transition: 0.4s;
+            display: flex; flex-direction: column;
+        }
+        .car-card:hover { border-color: #ffd700; transform: scale(1.02); box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1); }
+        .car-card img { width: 100%; height: 220px; object-fit: cover; }
+        .car-info { padding: 25px; }
+        .car-info h3 { margin: 0; color: #ffd700; font-size: 24px; }
+        .car-info p { color: #888; margin: 10px 0 20px; }
+        .btn-view { color: #ffd700; font-weight: bold; border: 1px solid #ffd700; padding: 8px 15px; border-radius: 5px; font-size: 12px; }
+
+        footer { padding: 50px; text-align: center; color: #444; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CROWN ULZII'S BEST CARS COMPANY</div>
+    </header>
+
+    <div class="car-grid">
+        <a href="car1.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600">
+            <div class="car-info">
+                <h3>Porsche 911 GT3</h3>
+                <p>Төгс удирдлага ба хурдны гайхамшиг.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+
+        <a href="car2.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=600">
+            <div class="car-info">
+                <h3>BMW M4</h3>
+                <p>Хүч чадал ба Германы технологи.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+
+        <a href="car3.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=600">
+            <div class="car-info">
+                <h3>Lamborghini Huracan</h3>
+                <p>Италийн галт араатан.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+
+        <a href="car4.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=600">
+            <div class="car-info">
+                <h3>Mercedes AMG GT</h3>
+                <p>Тансаг байдал ба спорт чадвар.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+
+        <a href="car5.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1606148332152-3027b1f3c316?q=80&w=600">
+            <div class="car-info">
+                <h3>Audi R8 V10</h3>
+                <p>Кваттро хөтлөгч ба хурд.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+
+        <a href="car6.html" class="car-card">
+            <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=600">
+            <div class="car-info">
+                <h3>Tesla Model S Plaid</h3>
+                <p>Цахилгаан хөдөлгүүрийн хүч.</p>
+                <span class="btn-view">ҮЗЭХ</span>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>
